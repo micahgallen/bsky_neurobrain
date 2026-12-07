@@ -27,6 +27,7 @@ QUALITY_THRESHOLD = 3  # Minimum score to include in feed
 BANNED_DIDS = {
     "did:plc:cyy3irakdgdbhcdtd4ik6aro",  # thecovidinfoguy.bsky.social
     "did:plc:6qsr3ebzrptzaycswv63nnh4",  # yourdigitalbrain.bsky.social (viralhunt.io content farm)
+    "did:plc:7ozf7furnjx7xfq2dj7ws24f",  # tinyarms-tinyart.bsky.social
 }
 
 
