@@ -26,6 +26,7 @@ QUALITY_THRESHOLD = 3  # Minimum score to include in feed
 # off-topic accounts dominate ranking and crowd out genuine neuroscience.
 BANNED_DIDS = {
     "did:plc:cyy3irakdgdbhcdtd4ik6aro",  # thecovidinfoguy.bsky.social
+    "did:plc:6qsr3ebzrptzaycswv63nnh4",  # yourdigitalbrain.bsky.social (viralhunt.io content farm)
 }
 
 
