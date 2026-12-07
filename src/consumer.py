@@ -29,6 +29,10 @@ BANNED_DIDS = {
     "did:plc:6qsr3ebzrptzaycswv63nnh4",  # yourdigitalbrain.bsky.social (viralhunt.io content farm)
     "did:plc:7ozf7furnjx7xfq2dj7ws24f",  # tinyarms-tinyart.bsky.social
     "did:plc:mxpakn6l6fymqhsfkcmy6z6g",  # aihealth-hub.bsky.social
+    "did:plc:hah54l5bbz3jxtma7f24nzjw",  # cerebrodigital.net (Spanish twin of yourdigitalbrain)
+    "did:plc:3oip7bb5i6cbakqcppjqyr4j",  # jeeves-ai.bsky.social (AI persona)
+    "did:plc:islkubs5tqrf2kffsuqt2qgl",  # askaneuro.bsky.social (generated summaries)
+    "did:plc:xvo7gsaojuuuxc6rlw374pls",  # judgement-bot.bsky.social (self-labelled bot)
 }
 
 
